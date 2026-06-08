@@ -61,7 +61,7 @@ h1 {
 
 .cell {
   position: relative;
-  aspect-ratio: 3 / 2.25;
+  aspect-ratio: 3 / 2;
   overflow: hidden;
   border: 1px solid rgba(100, 115, 150, 0.25);
   border-radius: 18px;
@@ -90,7 +90,7 @@ h1 {
   height: 400px;
   border: none;
   transform-origin: top left;
-  transform: scale(calc(100% / 600));
+  transform: scale(0.6);
 }
 
 footer {
